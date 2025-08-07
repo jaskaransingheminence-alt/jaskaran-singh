@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CJ Infotech - AI-First Product Innovation</title>
+    <meta name="description" content="CJ Infotech builds advanced solutions using Generative AI, Agentic Systems, and Scalable Cloud Infrastructure for the intelligent enterprise.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#1e40af',
+                        'secondary': '#0891b2',
+                        'accent': '#06b6d4',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter text-gray-900 bg-white">
+    
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-md transition-all duration-300" id="header">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-sm">CJ</span>
+                    </div>
+                    <span class="text-xl font-bold text-primary">CJ Infotech</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors duration-300">Services</a>
+                    <a href="#industries" class="text-gray-700 hover:text-primary transition-colors duration-300">Industries</a>
+                    <a href="#process" class="text-gray-700 hover:text-primary transition-colors duration-300">Our Process</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-primary transition-colors duration-300">Testimonials</a>
+                    <a href="#contact" class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors duration-300">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden focus:outline-none" id="mobile-menu-button" aria-label="Toggle mobile menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="md:hidden mt-4 hidden" id="mobile-menu">
+                <div class="flex flex-col space-y-4">
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors duration-300">Services</a>
+                    <a href="#industries" class="text-gray-700 hover:text-primary transition-colors duration-300">Industries</a>
+                    <a href="#process" class="text-gray-700 hover:text-primary transition-colors duration-300">Our Process</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-primary transition-colors duration-300">Testimonials</a>
+                    <a href="#contact" class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors duration-300 text-center">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-primary via-blue-800 to-secondary overflow-hidden" id="hero">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-primary/20 to-transparent"></div>
+        
+        <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 opacity-0 animate-fade-in-up">
+                AI-First Product Innovation for the 
+                <span class="text-accent">Intelligent Enterprise</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto opacity-0 animate-fade-in-up animation-delay-300">
+                We build advanced solutions using Generative AI, Agentic Systems, and Scalable Cloud Infrastructure.
+            </p>
+            <button class="bg-accent hover:bg-cyan-600 text-white font-semibold px-8 py-4 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 opacity-0 animate-fade-in-up animation-delay-600">
+                Talk to Us
+            </button>
+        </div>
+        
+        <!-- Animated Background Elements -->
+        <div class="absolute top-20 left-10 w-20 h-20 bg-accent/20 rounded-full animate-pulse"></div>
+        <div class="absolute bottom-20 right-10 w-32 h-32 bg-blue-500/20 rounded-full animate-pulse animation-delay-1000"></div>
+        <div class="absolute top-1/2 left-1/4 w-16 h-16 bg-white/10 rounded-full animate-pulse animation-delay-500"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 bg-gray-50" id="services">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">What We Do</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We specialize in cutting-edge technologies that drive business transformation and innovation.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">Generative AI</h3>
+                    <p class="text-gray-600">Advanced AI models for content generation, automation, and intelligent decision-making systems.</p>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-secondary/20 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">Agentic Systems</h3>
+                    <p class="text-gray-600">Autonomous agents that can reason, plan, and execute complex tasks with minimal human intervention.</p>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="w-16 h-16 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-accent/20 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">Web & Mobile Development</h3>
+                    <p class="text-gray-600">Modern, responsive applications built with cutting-edge frameworks and best practices.</p>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="w-16 h-16 bg-purple-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-purple-500/20 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">RPA & Automation</h3>
+                    <p class="text-gray-600">Streamline business processes with intelligent automation and robotic process automation solutions.</p>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="w-16 h-16 bg-green-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-green-500/20 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">Cloud Infrastructure</h3>
+                    <p class="text-gray-600">Scalable, secure cloud solutions with modern DevOps practices and infrastructure as code.</p>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="w-16 h-16 bg-orange-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-orange-500/20 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-orange-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M9 11H7v6h2v-6zm4 0h-2v6h2v-6zm4 0h-2v6h2v-6zm2.5-9H19v2h-1.5v1h-13V4H3V2h1.5C5.33 2 6 2.67 6 3.5S5.33 5 4.5 5h15zM6 19v2h12v-2H6z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">MLOps</h3>
+                    <p class="text-gray-600">End-to-end machine learning operations for model deployment, monitoring, and lifecycle management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="py-20 bg-white" id="industries">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Industries We Serve</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We bring specialized expertise across diverse industries to deliver tailored solutions.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Industry Card 1 -->
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-blue-500 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">Healthcare</h3>
+                    <p class="text-gray-600">AI-powered diagnostics, patient management, and healthcare automation solutions.</p>
+                </div>
+                
+                <!-- Industry Card 2 -->
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-green-500 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">EdTech</h3>
+                    <p class="text-gray-600">Personalized learning platforms and educational technology innovations.</p>
+                </div>
+                
+                <!-- Industry Card 3 -->
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-purple-500 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M14 6V4h-4v2h4zM4 8v11h16V8H4zm16-2c1.11 0 2 .89 2 2v11c0 1.11-.89 2-2 2H4c-1.11 0-2-.89-2-2l.01-11c0-1.11.88-2 1.99-2h4V4c0-1.11.89-2 2-2h4c1.11 0 2 .89 2 2v2h4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">Travel & Hospitality</h3>
+                    <p class="text-gray-600">Smart booking systems and personalized travel experience platforms.</p>
+                </div>
+                
+                <!-- Industry Card 4 -->
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-orange-500 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12L8.1 13h7.45c.75 0 1.41-.41 1.75-1.03L21.7 4H5.21l-.94-2H1zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">Retail</h3>
+                    <p class="text-gray-600">E-commerce optimization and intelligent inventory management systems.</p>
+                </div>
+                
+                <!-- Industry Card 5 -->
+                <div class="bg-gradient-to-br from-red-50 to-red-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-red-500 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">Real Estate</h3>
+                    <p class="text-gray-600">Property management and real estate analytics with AI-driven insights.</p>
+                </div>
+                
+                <!-- Industry Card 6 -->
+                <div class="bg-gradient-to-br from-indigo-50 to-indigo-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-indigo-500 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20 8h-2.81c-.45-.78-1.07-1.45-1.82-1.96L17 4.41 15.59 3l-2.17 2.17C12.96 5.06 12.49 5 12 5s-.96.06-1.42.17L8.41 3 7 4.41l1.62 1.63C7.88 6.55 7.26 7.22 6.81 8H4v2h2.09c-.05.33-.09.66-.09 1v1H4v2h2v1c0 .34.04.67.09 1H4v2h2.81c1.04 1.79 2.97 3 5.19 3s4.15-1.21 5.19-3H20v-2h-2.09c.05-.33.09-.66.09-1v-1h2v-2h-2v-1c0-.34-.04-.67-.09-1H20V8z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-900">Supply Chain</h3>
+                    <p class="text-gray-600">Intelligent logistics and supply chain optimization with predictive analytics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="py-20 bg-gray-50" id="process">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Our Process</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    A systematic approach to delivering exceptional results through proven methodologies.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative">
+                <!-- Process Step 1 -->
+                <div class="text-center relative">
+                    <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-2xl font-bold text-white">1</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-4 text-gray-900">Discovery & Strategy</h3>
+                    <p class="text-sm text-gray-600">Understanding your business needs and defining the strategic roadmap.</p>
+                </div>
+                
+                <!-- Process Step 2 -->
+                <div class="text-center relative">
+                    <div class="w-20 h-20 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-2xl font-bold text-white">2</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-4 text-gray-900">Architecture & Design</h3>
+                    <p class="text-sm text-gray-600">Creating scalable architecture and user-centered design solutions.</p>
+                </div>
+                
+                <!-- Process Step 3 -->
+                <div class="text-center relative">
+                    <div class="w-20 h-20 bg-accent rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-2xl font-bold text-white">3</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-4 text-gray-900">Model Development</h3>
+                    <p class="text-sm text-gray-600">Building and training AI models with cutting-edge techniques.</p>
+                </div>
+                
+                <!-- Process Step 4 -->
+                <div class="text-center relative">
+                    <div class="w-20 h-20 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-2xl font-bold text-white">4</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-4 text-gray-900">Deployment</h3>
+                    <p class="text-sm text-gray-600">Seamless deployment with robust testing and quality assurance.</p>
+                </div>
+                
+                <!-- Process Step 5 -->
+                <div class="text-center relative">
+                    <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-2xl font-bold text-white">5</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-4 text-gray-900">Monitoring & Evolution</h3>
+                    <p class="text-sm text-gray-600">Continuous monitoring and iterative improvements for optimal performance.</p>
+                </div>
+                
+                <!-- Connection Line (Hidden on mobile) -->
+                <div class="hidden md:block absolute top-10 left-0 w-full h-0.5 bg-gray-300 z-0"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-white" id="testimonials">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">What Our Clients Say</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Trusted by leading companies to deliver innovative solutions that drive real business impact.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://via.placeholder.com/64x64/1e40af/ffffff?text=JS" alt="John Smith" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-900">John Smith</h4>
+                            <p class="text-sm text-gray-600">CTO, TechCorp</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">
+                        "CJ Infotech transformed our business with their AI solutions. The agentic systems they built have automated 80% of our manual processes, saving us millions in operational costs."
+                    </p>
+                    <div class="flex space-x-2">
+                        <div class="w-8 h-8 bg-gray-200 rounded flex items-center justify-center">
+                            <span class="text-xs font-bold">TC</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://via.placeholder.com/64x64/0891b2/ffffff?text=MJ" alt="Maria Johnson" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Maria Johnson</h4>
+                            <p class="text-sm text-gray-600">VP Innovation, HealthTech Solutions</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">
+                        "Their expertise in healthcare AI is unmatched. The diagnostic tools they developed have improved our accuracy by 95% and reduced diagnosis time significantly."
+                    </p>
+                    <div class="flex space-x-2">
+                        <div class="w-8 h-8 bg-gray-200 rounded flex items-center justify-center">
+                            <span class="text-xs font-bold">HT</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://via.placeholder.com/64x64/06b6d4/ffffff?text=DW" alt="David Wilson" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-900">David Wilson</h4>
+                            <p class="text-sm text-gray-600">Founder, EduLearn</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">
+                        "The personalized learning platform built by CJ Infotech has revolutionized our educational approach. Student engagement increased by 300% within the first quarter."
+                    </p>
+                    <div class="flex space-x-2">
+                        <div class="w-8 h-8 bg-gray-200 rounded flex items-center justify-center">
+                            <span class="text-xs font-bold">EL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20 bg-gray-900 text-white" id="contact">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Ready to transform your business with AI? Let's discuss your project and explore the possibilities.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <h3 class="text-2xl font-semibold mb-6">Send us a message</h3>
+                    <form class="space-y-6" id="contact-form">
+                        <div>
+                            <label for="name" class="block text-sm font-medium mb-2">Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent text-white placeholder-gray-400" placeholder="Your full name">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium mb-2">Email</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent text-white placeholder-gray-400" placeholder="your.email@company.com">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent text-white placeholder-gray-400" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-accent hover:bg-cyan-600 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Locations -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Our Locations</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Location 1 -->
+                        <div class="bg-gray-800 p-6 rounded-xl">
+                            <h4 class="text-lg font-semibold mb-3 text-accent">Ludhiana, India</h4>
+                            <p class="text-gray-300 text-sm mb-2">123 Technology Park<br>Ludhiana, Punjab 141001</p>
+                            <p class="text-gray-300 text-sm mb-1">+91 98765 43210</p>
+                            <p class="text-gray-300 text-sm">ludhiana@cjinfotech.com</p>
+                        </div>
+                        
+                        <!-- Location 2 -->
+                        <div class="bg-gray-800 p-6 rounded-xl">
+                            <h4 class="text-lg font-semibold mb-3 text-accent">Mohali, India</h4>
+                            <p class="text-gray-300 text-sm mb-2">456 IT City<br>Mohali, Punjab 160062</p>
+                            <p class="text-gray-300 text-sm mb-1">+91 98765 43211</p>
+                            <p class="text-gray-300 text-sm">mohali@cjinfotech.com</p>
+                        </div>
+                        
+                        <!-- Location 3 -->
+                        <div class="bg-gray-800 p-6 rounded-xl">
+                            <h4 class="text-lg font-semibold mb-3 text-accent">Brampton, Canada</h4>
+                            <p class="text-gray-300 text-sm mb-2">789 Innovation Drive<br>Brampton, ON L6T 4K9</p>
+                            <p class="text-gray-300 text-sm mb-1">+1 905 123 4567</p>
+                            <p class="text-gray-300 text-sm">brampton@cjinfotech.com</p>
+                        </div>
+                        
+                        <!-- Location 4 -->
+                        <div class="bg-gray-800 p-6 rounded-xl">
+                            <h4 class="text-lg font-semibold mb-3 text-accent">Brooklyn, NY, USA</h4>
+                            <p class="text-gray-300 text-sm mb-2">321 Tech Boulevard<br>Brooklyn, NY 11201</p>
+                            <p class="text-gray-300 text-sm mb-1">+1 718 987 6543</p>
+                            <p class="text-gray-300 text-sm">brooklyn@cjinfotech.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="flex items-center space-x-2 mb-4 md:mb-0">
+                    <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-sm">CJ</span>
+                    </div>
+                    <span class="text-xl font-bold text-white">CJ Infotech</span>
+                </div>
+                <p class="text-gray-400 text-sm">
+                    © 2024 CJ Infotech. All rights reserved. Built with ❤️ for the intelligent enterprise.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
